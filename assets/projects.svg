@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="212" viewBox="0 0 1000 212" role="img" aria-labelledby="title desc">
+  <title id="title">kllin · Selected Projects</title>
+  <desc id="desc">Three connected symbols for an AI workspace, agent replay, and service monitoring.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".28">
+      <stop stop-color="#0d1924"/><stop offset="1" stop-color="#112c35"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1" y2="0">
+      <stop stop-color="#78ead2"/><stop offset=".57" stop-color="#75c7f7"/><stop offset="1" stop-color="#ffca76"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="6" r="1.15" fill="#a4cecd" opacity=".18"/>
+    </pattern>
+    <clipPath id="safe"><rect width="1000" height="212" rx="16"/></clipPath>
+    <linearGradient id="veil"><stop offset=".25" stop-color="#0d1924"/><stop offset=".55" stop-color="#0d1924" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tile" x2=".4" y2="1"><stop stop-color="#243e4a"/><stop offset="1" stop-color="#12232f"/></linearGradient>
+  </defs>
+  <g clip-path="url(#safe)">
+    <rect width="1000" height="212" fill="url(#bg)"/>
+    <rect width="1000" height="212" fill="url(#dots)"/>
+    <g fill="none" stroke="#34616a" stroke-width="1.35" opacity=".7">
+      <path d="M340 66H480Q496 66 496 50V2Q496-14 512-14 M323 146H457Q473 146 473 162V217 M575-3V11Q575 26 590 26H801Q824 26 824 3V-5"/>
+      <path d="M340 166H409Q425 166 425 182V215M523 217V161Q523 146 538 146H620Q636 146 636 162V186Q636 202 652 202H732"/>
+      <path d="M776 212V159Q776 146 789 146H909Q925 146 925 162V216M843 2V14Q843 46 873 46H1000M901 126H949Q965 126 965 142V166Q965 182 982 182H1000"/>
+      <path d="M367 46H450Q465 46 465 31V-3M662 82V66Q662 46 682 46H722M987-1V11Q987 26 1003 26"/>
+    </g>
+    <path d="M311 106H464Q484 106 498 92L510 80Q524 66 542 66H595Q610 66 625 81L675 131Q690 146 708 146H734Q752 146 767 131L817 81Q832 66 850 66H896Q913 66 928 81L938 91Q953 106 970 106H1020" fill="none" stroke="url(#accent)" stroke-width="2.75"/>
+    <rect width="1000" height="212" fill="url(#veil)"/>
+    <g fill="#0f212b" stroke-width="2.75">
+      <circle cx="448" cy="106" r="5" stroke="#76dfdf"/>
+      <circle cx="650" cy="106" r="5" stroke="#77cbf0"/>
+      <circle cx="792" cy="106" r="5" stroke="#cfc59f"/>
+      <circle cx="971" cy="106" r="5" stroke="#ffca76"/>
+    </g>
+    <g stroke-width="1.5" fill="url(#tile)">
+      <rect x="531" y="28" width="76" height="76" rx="21" stroke="#589b95"/>
+      <rect x="683" y="108" width="76" height="76" rx="21" stroke="#659bb9"/>
+      <rect x="835" y="28" width="76" height="76" rx="21" stroke="#be9c6e"/>
+    </g>
+    <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M566 48Q568 64 583 67Q569 69 566 85Q563 70 548 67Q563 64 566 48Z" stroke="#81ebce" stroke-width="3"/>
+      <path d="M583 47V57M578 52H588" stroke="#81ebce" stroke-width="3"/>
+      <path d="M703 132H717M715 146H736M730 160H740" stroke="#8cd8ff" stroke-width="6"/>
+      <path d="M851 68H861L868 51L877 81L885 61L889 68H895" stroke="#ffd180" stroke-width="3.6"/>
+    </g>
+    <g fill="#f4f6ef" transform="translate(53 34) scale(.97)">
+      <path d="M0 0H21V58L49 27H75L44 61L76 105H50L30 76L21 86V105H0Z"/>
+      <path d="M82 0H103V105H82ZM119 0H140V105H119ZM156 27H177V105H156Z"/>
+      <circle cx="166.5" cy="6" r="12" fill="#77e5c7"/>
+      <path d="M193 27H213V38Q221 25 239 25C258 25 269 38 269 60V105H248V62C248 49 243 44 233 44C222 44 214 52 214 65V105H193Z"/>
+    </g>
+    <text x="54" y="178" font-family="Consolas,'Liberation Mono',monospace" font-weight="bold" fill="#a1cccb" font-size="18" letter-spacing="4.1">SELECTED PROJECTS</text>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 ![kllin · Selected Projects](./assets/projects.svg)
 
+**[个人主页 ↗](https://kllin8154-arch.github.io/kllin-ai-lab/)**　·　[项目与工具](https://kllin8154-arch.github.io/kllin-ai-lab/#projects)　·　[技术文章](https://kllin8154-arch.github.io/kllin-ai-lab/#articles)
+
 ### [Agnovexa](https://github.com/kllin8154-arch/Agnovexa-Releases)　AI 桌面工作台
 
 把对话、项目文件和 MCP 工具放在一个工作区。按 `Ctrl + Alt + Space` 截取任意窗口，圈出问题就能带图提问。问到项目细节时，可以沿着回答里的引用回到原文。

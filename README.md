@@ -1,83 +1,44 @@
-<h1 align="center">Hi, I'm kllin 👋</h1>
+![kllin · AI Engineering / GIS](./assets/field-map.svg)
 
-<p align="center">
-  <b>AI 全栈工程师 / AI 应用工程师</b>
-</p>
-<p align="center">
-  专注 RAG 质量 · Agent 可观测性 · AI DevOps · Vibe Coding 工程化
-</p>
-<p align="center">
-  <i>我关注的不只是「AI 能不能生成」,而是 AI 系统能不能被验证、被追踪、被评测、被运维。</i>
-</p>
+我是 **kllin**，做 AI 全栈开发，也负责地质 GIS 项目的现场交付。我把重复的现场操作做成工具，把容易漏掉的检查写成回归用例。
 
-<p align="center">
-  <a href="https://noematrace.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-NoemaTrace-0d9488?style=for-the-badge" /></a>
-  <a href="https://juejin.cn/user/3436402825247465"><img src="https://img.shields.io/badge/掘金-博客-1e80ff?style=for-the-badge" /></a>
-  <a href="mailto:kllin8154@gmail.com"><img src="https://img.shields.io/badge/Email-联系我-ea4335?style=for-the-badge" /></a>
-</p>
+[个人站](https://kllin8154-arch.github.io/kllin-ai-lab/)　·　[我如何用 4 个 AI 工具接力开发](https://juejin.cn/post/7655523471275376691)　·　[联系我](mailto:kllin8154@gmail.com)
 
----
+## 我在做的工具
 
-### 🧭 What I'm Building
+**[GeoPublisher Workbench](https://github.com/kllin8154-arch/GeoPublisher-Workbench)　地图发布与验收**　[上手指南](https://github.com/kllin8154-arch/GeoPublisher-Workbench/blob/main/docs/QUICKSTART-ZH.md)
 
-我正在构建一套 **AI 工程实践体系** —— 一句话:**从会用 AI,到会保障 AI。**
+地图服务发布成功，打开却是一片空白。有时候放大一级，图层就出现了。我把这一步也写进了工作台。批量发布到 GeoServer 后，它会检查 WMS 返回的图片，遇到空白就放大局部复查。[查看实测记录](https://github.com/kllin8154-arch/GeoPublisher-Workbench/blob/main/docs/WMS-LIVE-READONLY-2026-11-01.md)
 
-`RAG 质量与证据可信` · `Agent 执行可观测` · `Context Engineering` · `AI DevOps` · `Vibe Coding 多 AI 协作`
+**[Agnovexa](https://github.com/kllin8154-arch/Agnovexa-Releases)　AI 桌面工作台**　[Windows 下载](https://github.com/kllin8154-arch/Agnovexa-Releases/releases/latest) · [扩展目录](https://github.com/kllin8154-arch/Agnovexa-Community)
 
----
+把对话、项目资料和 MCP 工具放在一起。测试界面时，按 `Ctrl + Alt + Space` 截取窗口，圈出问题就能带图提问。
 
-### 🚀 Featured Projects
+**[ProjVault](https://github.com/kllin8154-arch/ProjVault)　项目知识库**　[中文说明](https://github.com/kllin8154-arch/ProjVault/blob/main/README.zh-CN.md)
 
-| 项目 | 一句话定位 | 技术栈 | 链接 |
-|---|---|---|---|
-| **NoemaTrace** | Agent 执行回放 + 上下文浪费量化评分,纯前端零依赖 | React · TS · Vite · Vitest | [🔗 Live Demo](https://noematrace.vercel.app/) · [Repo](https://github.com/kllin8154-arch/noematrace) |
-| **ProjVault** | 企业级 RAG 知识中心:证据溯源 · 知识图谱 · 黄金评测集 | Spring Boot 4 · Java 17 · AntV G6 | [Repo](https://github.com/kllin8154-arch/ProjVault) |
-| **OpsMonitor** | 自动化监控平台:Sentinel 自动诊断 · Runbook · Incident 闭环 | Spring Boot · Prometheus · Vue 3 | [Repo](https://github.com/kllin8154-arch/ops-monitor) |
-| **UI-Library / Art UI** | 跨项目 UI 组件资产治理:扫描 · AI 补档 · 审核入库 | Java 17 · Spring Boot | [Repo](https://github.com/kllin8154-arch/art-ui) |
-| **agent-skill-router** | 面向 Claude Code / Codex 的 Skill 路由与约束体系 | CLAUDE.md / AGENTS.md 模板 | [Repo](https://github.com/kllin8154-arch/agent-skill-router) |
+“这条验收标准是在哪一版改的？”把项目目录交给 ProjVault，比较文档版本，再沿着回答里的引用回到原文核对。
 
-> 每个项目的详细「技术栈 + 解决的真实困境 + 量化结果」见各仓库 README。
+**[NoemaTrace](https://noematrace.vercel.app/)　Agent 执行回放**　[时间线截图](./assets/noematrace-timeline.jpg) · [对比截图](./assets/noematrace-comparison.jpg)
 
----
+首页用一条模拟记录重现了上面的空白地图问题。点开第 4 步和第 8 步，就能对照全图和局部图的请求范围与可见像素。也可以在浏览器里导入两次运行的 JSON，对比耗时、费用和 Token 用量。
 
-### 🛠️ My Engineering Method —— 多 AI 协作开发(VibeCoding)
+<details>
+<summary>更多项目和常用技术</summary>
 
-```text
-需求收敛 → 写 PRD / CLAUDE.md → Cowork 搭骨架 → Claude Code 做核心
-        → Codex 集成修复补测试 → DeepSeek 数据与文档收尾
-        → 人工验收 lint / test / build / UI → LESSONS.md 沉淀踩坑
-```
+- [Agnovexa One](https://github.com/kllin8154-arch/QuotaHub) · 在桌面查看 AI 订阅用量、API 余额与历史变化
+- [桌屿 DeskIsle](https://github.com/kllin8154-arch/DeskIsle-Releases/releases) · 用可折叠的收纳盒整理 Windows 桌面
+- [OpsMonitor](https://github.com/kllin8154-arch/ops-monitor) · 从服务器告警追到诊断结果和处置记录
+- [Agent Skill Router](https://github.com/kllin8154-arch/agent-skill-router) · 给 Codex 和 Claude Code 配置技能选择规则
+- [ArtUI](https://github.com/kllin8154-arch/art-ui) · 用于作品集、摄影和画廊的 React 组件
 
-我用 `CLAUDE.md` / `AGENTS.md` / `LESSONS.md` 约束 AI:
+平时用 Java / Spring Boot 写服务，用 TypeScript / React 和 Electron 做界面，用 Python、GDAL、PostGIS 和 GeoServer 处理和发布空间数据。
 
-- 🚫 防止 AI 凭过时记忆写代码(第三方库强制核版本)
-- 🧭 防止多 Agent 架构漂移(项目定位 / 目录 / 禁止事项写死)
-- ✅ 每轮必须输出测试与构建结果,踩坑沉淀成下一轮约束
+</details>
 
----
+## 开源贡献 · [morluto/rea](https://github.com/morluto/rea)
 
-### 🧰 Tech Stack
+我提交的这 5 个 PR 都已合并。
 
-**AI 应用** RAG / GraphRAG · 证据溯源问答 · Prompt 工程 · Agent 可观测 · 上下文工程
-**后端** Java 17 · Spring Boot · JPA · Python / FastAPI · RBAC
-**前端** React · Vue 3 · TypeScript · Vite · AntV G6 / React Flow
-**数据 / 运维** MySQL · pgvector · Docker · Prometheus · Grafana · Vercel
-**AI 工具链** Claude Code · Codex · Cursor · DeepSeek · 多 AI 接力协作
-
----
-
-### ✍️ Writing
-
-持续把多 AI 协作开发的踩坑和方法论整理成文章:
-
-- 📝 [我用 4 个 AI 工具接力开发了 4 个系统:Vibe Coding 不是让 AI 随便写代码](你的掘金文章链接)
-
-**后续计划**:Agent Trace 与 Context Waste Score · 企业级 RAG 为什么不能只做文档聊天 · 多 AI 协作如何防架构漂移 · AI DevOps 自动诊断闭环
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kllin8154-arch&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-</p>
-
-<p align="center"><i>从会用 AI,到会保障 AI。</i></p>
+- **[按需加载工具定义](https://github.com/morluto/rea/pull/26021)**。在 DeepSeek Harness 的本地模拟测试中，工具目录包含 304 项。改为按需加载后，冷启动时预估输入从 505,147 降至 161,394 Token，减少约 **68%**。
+- **精简 MCP 响应**。让客户端[复用已缓存的元数据](https://github.com/morluto/rea/pull/23948)，合并[摘要和链接中的重复字段](https://github.com/morluto/rea/pull/23978)，并[复用会话清单](https://github.com/morluto/rea/pull/25928)。
+- **[改进中文搜索](https://github.com/morluto/rea/pull/23944)**。输入 `检查csv写入函数`，也能找到标题里的“检查 CSV 写入函数”。
